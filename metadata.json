@@ -1,0 +1,6 @@
+{
+  "name": "RABBIT AI",
+  "description": "RABBIT AI — Bengali & English autonomous personal voice assistant with A-to-Z mobile control, Gemini AI, emotion engine, 23 rotatable 3D orbs, 22 themes, and 30+ daily power tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

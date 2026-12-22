@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">RABBIT AI</string>
+    <string name="app_tagline">PERSONAL AI</string>
+    <string name="control_label">RABBIT AI Device Control</string>
+    <string name="control_description">Allows RABBIT AI to read visible interface elements and perform taps, text entry, scrolling, and navigation only when you ask. Risky actions such as sending, calling, deleting, or payments require your explicit confirmation. Banking, UPI, and password apps are protected.</string>
+</resources>
